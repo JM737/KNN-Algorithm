@@ -14,7 +14,7 @@
 | **Tools** | Python, Jupyter Notebook, scikit-learn, Matplotlib |
 | **Scope** | Course activity demonstrating model training, prediction, evaluation, and visualization |
 
-**View the accompanying activity document:** [Open the DOCX](PT-P2-BILLONES_JERMAINE.docx). A PDF copy is not currently present in this repository, so this link opens the Word document.
+**View the activity paper:** [Open the PDF](PT-P2-BILLONES_JERMAINE.pdf). The PDF is the recommended version for employers; the [editable DOCX](PT-P2-BILLONES_JERMAINE.docx) is also available.
 
 ## Abstract
 
@@ -97,5 +97,6 @@ pip install scikit-learn matplotlib jupyter
 | File | Purpose |
 |---|---|
 | [`PT-P2-BILLONES_JERMAINE.ipynb`](PT-P2-BILLONES_JERMAINE.ipynb) | Executable notebook: data loading, split, KNN training and prediction, metrics, and plots |
-| [`PT-P2-BILLONES_JERMAINE.docx`](PT-P2-BILLONES_JERMAINE.docx) | Accompanying course activity document |
-| `READMe.md` | Project overview, IMRAD case study, results, limitations, and reproduction steps |
+| [`PT-P2-BILLONES_JERMAINE.pdf`](PT-P2-BILLONES_JERMAINE.pdf) | Employer-friendly, read-only copy of the accompanying course activity paper |
+| [`PT-P2-BILLONES_JERMAINE.docx`](PT-P2-BILLONES_JERMAINE.docx) | Editable copy of the course activity paper |
+| `README.md` | Project overview, IMRAD case study, results, limitations, and reproduction steps |
