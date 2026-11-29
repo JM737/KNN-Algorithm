@@ -1,6 +1,6 @@
 # Iris Species Classification | K-Nearest Neighbors
 
-> **Academic programming activity — not a full research study.** This project demonstrates a basic supervised learning workflow using the K-Nearest Neighbors (KNN) algorithm. The result below comes from one fixed train/test split and is included as an instructional outcome, not as a validated claim of general performance.
+> **Academic learning activity - not a full research study.** The professor provided the code and data for this activity. The assignment was to study the concepts, follow the workflow, and understand how K-Nearest Neighbors (KNN) works; the code is not presented as independently authored. The result below comes from one fixed train/test split and is an instructional outcome, not a validated claim of general performance.
 
 ## Project snapshot
 
@@ -14,11 +14,11 @@
 | **Tools** | Python, Jupyter Notebook, scikit-learn, Matplotlib |
 | **Scope** | Course activity demonstrating model training, prediction, evaluation, and visualization |
 
-**View the activity paper:** [Open the PDF](PT-P2-BILLONES_JERMAINE.pdf). The PDF is the recommended version for employers; the [editable DOCX](PT-P2-BILLONES_JERMAINE.docx) is also available.
+**View the activity paper:** [Open the PDF](PT-P2-BILLONES_JERMAINE.pdf).
 
 ## Abstract
 
-This activity applies K-Nearest Neighbors to classify Iris flowers using sepal and petal measurements. The dataset is loaded from scikit-learn, divided into training and test subsets, and used to fit a classifier with `k = 3`. On the notebook's recorded 80/20 split, the model achieved 96.67% accuracy across 30 test observations. A classification report and confusion matrix provide additional class-level context. The exercise demonstrates a reproducible introductory workflow; it does not include repeated validation, parameter optimization, or evidence that the result generalizes beyond this split.
+This activity uses professor-provided code to demonstrate K-Nearest Neighbors classification of Iris flowers from sepal and petal measurements. Its learning goal is to understand the algorithm and its workflow: loading labeled data, splitting observations, fitting a classifier with `k = 3`, predicting labels, and interpreting evaluation metrics. On the notebook's recorded 80/20 split, the model achieved 96.67% accuracy across 30 test observations. This is an instructional result from one split, not evidence of generalizable performance.
 
 ## 1. Introduction
 
@@ -80,13 +80,13 @@ The single error was a versicolor observation predicted as virginica. Since thes
 
 The activity shows how a distance-based model can classify labeled measurements and how a confusion matrix reveals the type of error behind an overall accuracy score. It also provides a foundation for discussing how the choice of `k`, distance metric, and feature scales can affect KNN.
 
-This repository documents a **course/programming activity**, not a fully fledged research study. It does not present a research design for scientific inference, collect novel data, compare algorithms systematically, use repeated cross-validation, quantify uncertainty, or independently replicate results. The reported score should not be represented as a production-ready model or as evidence of generalization.
+This repository documents a **course/programming activity**, not a fully fledged research study. The professor supplied the code and data; the student's objective was to learn the KNN concept and understand how the workflow operates. It does not present a research design for scientific inference, collect novel data, compare algorithms systematically, use repeated cross-validation, quantify uncertainty, or independently replicate results. The reported score should not be represented as a production-ready model or as evidence of generalization.
 
 Possible next steps for a more rigorous experiment include using stratified cross-validation, applying feature standardization within a pipeline, comparing several values of `k` and distance metrics, and reporting variation across folds. These are extensions, not results of the current activity.
 
 ## Reproduction
 
-Open [`PT-P2-BILLONES_JERMAINE.ipynb`](PT-P2-BILLONES_JERMAINE.ipynb) in Jupyter Notebook or Google Colab and run the cells in order. The Iris data is loaded from scikit-learn. Install the required packages with:
+Open [`PT-P2-BILLONES_JERMAINE.ipynb`](PT-P2-BILLONES_JERMAINE.ipynb) in Jupyter Notebook or Google Colab to review the professor-provided code and run the cells. The Iris data is loaded from scikit-learn. Install the required packages with:
 
 ```bash
 pip install scikit-learn matplotlib jupyter
@@ -96,6 +96,6 @@ pip install scikit-learn matplotlib jupyter
 
 | File | Purpose |
 |---|---|
-| [`PT-P2-BILLONES_JERMAINE.ipynb`](PT-P2-BILLONES_JERMAINE.ipynb) | Executable notebook: data loading, split, KNN training and prediction, metrics, and plots |
-| [`PT-P2-BILLONES_JERMAINE.pdf`](PT-P2-BILLONES_JERMAINE.pdf) | Employer-friendly, read-only copy of the accompanying course activity paper |
+| [`PT-P2-BILLONES_JERMAINE.ipynb`](PT-P2-BILLONES_JERMAINE.ipynb) | Notebook containing professor-provided code used to study the KNN workflow, evaluation metrics, and plots |
+| [`PT-P2-BILLONES_JERMAINE.pdf`](PT-P2-BILLONES_JERMAINE.pdf) | PDF copy of the course activity paper |
 | `README.md` | Project overview, IMRAD case study, results, limitations, and reproduction steps |
