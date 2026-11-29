@@ -100,7 +100,7 @@ pip install scikit-learn matplotlib jupyter
 | [`PT-P2-BILLONES_JERMAINE.pdf`](PT-P2-BILLONES_JERMAINE.pdf) | PDF copy of the course activity paper |
 | `README.md` | Project overview, IMRAD case study, results, limitations, and reproduction steps |
 
-Citation and academic integrity
+# Citation and academic integrity
 
 When reusing this repository, retain the attribution that the professor supplied the dataset and starter code/notebook. The student contribution is the learning exercise, interpretation, and accompanying documentation/report, as applicable to the submitted course work. Do not present the supplied code or dataset as independently authored.
 
