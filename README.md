@@ -98,5 +98,4 @@ pip install scikit-learn matplotlib jupyter
 |---|---|
 | [`PT-P2-BILLONES_JERMAINE.ipynb`](PT-P2-BILLONES_JERMAINE.ipynb) | Executable notebook: data loading, split, KNN training and prediction, metrics, and plots |
 | [`PT-P2-BILLONES_JERMAINE.pdf`](PT-P2-BILLONES_JERMAINE.pdf) | Employer-friendly, read-only copy of the accompanying course activity paper |
-| [`PT-P2-BILLONES_JERMAINE.docx`](PT-P2-BILLONES_JERMAINE.docx) | Editable copy of the course activity paper |
 | `README.md` | Project overview, IMRAD case study, results, limitations, and reproduction steps |
